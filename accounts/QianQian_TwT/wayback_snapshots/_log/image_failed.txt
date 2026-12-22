@@ -1,8 +1,5 @@
-https://pbs.twimg.com/media/HMgL8dSbQAAS1-D.jpg
 https://pbs.twimg.com/media/HMfR-UrawAAHIaK.jpg
-https://pbs.twimg.com/media/HMgqMwcawAA-7ZA.jpg
 https://pbs.twimg.com/media/HMgnC3Ga4AATps3.jpg
-https://pbs.twimg.com/media/HMgb_sdbUAAuuKk.jpg
 https://pbs.twimg.com/media/HMgy09sbkAAHoa1.jpg
 https://pbs.twimg.com/media/HMiefb6aUAAU9rP.jpg
 https://pbs.twimg.com/media/HMXXjgeaEAAew1J.jpg
@@ -15,7 +12,6 @@ https://pbs.twimg.com/media/HMiefcZaAAA133P.jpg
 https://pbs.twimg.com/media/HMjHKGPb0AELMTF.jpg
 https://pbs.twimg.com/media/HMrIdrobEAAMmHR.jpg
 https://pbs.twimg.com/media/HMo2Ujea4AAapJX.jpg
-https://pbs.twimg.com/media/HNxD_H2W8AApRPr.jpg
 https://pbs.twimg.com/media/HMiefiOaMAAL7Av.jpg
 https://pbs.twimg.com/media/HN6ukAoaQAA78Rq.jpg
 https://pbs.twimg.com/media/HN961dTbUAAEoZM.jpg
@@ -24,7 +20,6 @@ https://pbs.twimg.com/media/HMjHKLgaYAAaN2k.jpg
 https://pbs.twimg.com/media/HOBeASka0AAWY_E.jpg
 https://pbs.twimg.com/media/HMrIdrybsAAPtmq.jpg
 https://pbs.twimg.com/media/HMjHK74aYAAYkHQ.jpg
-https://pbs.twimg.com/media/HOUHDm2a0AAGksq.jpg
 https://pbs.twimg.com/media/HOUSamDbMAA6bvg.jpg
 https://pbs.twimg.com/media/HOymnUHaUAAvWep.jpg
 https://pbs.twimg.com/media/HOyZjSOasAEbNv-.jpg
@@ -33,19 +28,15 @@ https://pbs.twimg.com/media/HOynEolbYAAR1QN.jpg
 https://pbs.twimg.com/media/HOyvLOXaoAAAOST.jpg
 https://pbs.twimg.com/media/HOzBwj-bYAAu0zZ.jpg
 https://pbs.twimg.com/media/HMgnC4MaIAALI1d.jpg
-https://pbs.twimg.com/media/HPCiVfAbAAAjeYi.jpg
 https://pbs.twimg.com/media/HPB9fpaaYAAJO5R.jpg
 https://pbs.twimg.com/media/HO9ZhoKboAADGqv.jpg
 https://pbs.twimg.com/media/HO1-D0jboAAJj5_.jpg
 https://pbs.twimg.com/media/HO1ADIzbYAAHp1U.jpg
 https://pbs.twimg.com/media/HPB0nk4bgAAbPcB.jpg
-https://pbs.twimg.com/media/HPHySVJbYAAU5ov.jpg
 https://pbs.twimg.com/media/HOzYKHEbEAAP3vf.jpg
-https://pbs.twimg.com/media/HPIAy9la4AA1LNw.jpg
 https://pbs.twimg.com/media/HOpHC98a4AAZ_-4.jpg
 https://pbs.twimg.com/media/HOyZj0kaoAAxbqX.jpg
 https://pbs.twimg.com/media/HOyvLs9aIAA023X.jpg
-https://pbs.twimg.com/media/HPSMxwNaMAAuziV.jpg
 https://pbs.twimg.com/media/HO9ZiciacAA04Ez.jpg
 https://pbs.twimg.com/media/HO1-ERFasAADNQf.jpg
 https://pbs.twimg.com/media/HPX6DPxbQAERgKk.jpg
@@ -59,4 +50,5 @@ https://pbs.twimg.com/media/HPgCoyCaEAAhSGB.jpg
 https://pbs.twimg.com/media/HO1-EwwacAABGQp.jpg
 https://pbs.twimg.com/media/HPbAkEMbUAAADQs.jpg
 https://pbs.twimg.com/media/HNxvA8TacAAKJxM.jpg
-https://pbs.twimg.com/media/HMo2UjmaMAACEPb.jpg
+https://pbs.twimg.com/media/HPa_fa8aoAAKXZx.jpg
+https://pbs.twimg.com/media/HPSMybMaEAAuurh.jpg
